@@ -1,0 +1,15 @@
+.programs{position:relative;background:var(--green-800);padding:clamp(40px,5vw,56px) 0;overflow:hidden}
+.programs__grid{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr repeat(4,minmax(0,1fr));gap:16px;align-items:center}
+.programs__intro{align-self:center;padding-right:8px}
+.programs__intro .eyebrow{color:var(--gold);font-size:13px}
+.programs__intro h2{font-size:clamp(22px,2.1vw,27px);line-height:1.15;font-weight:800;margin:8px 0 12px}
+.programs__intro>p:not(.eyebrow){font-size:13px;color:#d6e4db;margin-bottom:16px}
+.programs__more{color:var(--gold);font-weight:600;font-size:13.5px}
+.pcard{align-self:start;background:var(--cream);color:var(--ink);border-radius:16px;overflow:hidden;box-shadow:0 10px 26px rgba(0,0,0,.3);transition:transform .25s;display:flex;flex-direction:column}
+.pcard:hover{transform:translateY(-5px)}
+.pcard img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.pcard div{padding:12px 14px 16px;text-align:center}
+.pcard b{display:block;font-size:15px;line-height:1.2;margin-bottom:6px}
+.pcard small{font-size:12px;color:#4a5d51;display:block;line-height:1.35}
+@media (max-width:1060px){.programs__grid{grid-template-columns:repeat(2,1fr)}.programs__intro{grid-column:1/-1}}
+@media (max-width:520px){.programs__grid{grid-template-columns:1fr}}

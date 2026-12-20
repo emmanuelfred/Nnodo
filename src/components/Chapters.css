@@ -1,0 +1,14 @@
+.chapters{background:var(--cream-2);color:var(--ink);padding:16px 0}
+.chapters__row{display:flex;align-items:center;gap:20px}
+.chapters h3{font-size:17px;line-height:1.15;font-weight:700;color:var(--green-800);flex:none}
+.chapters__list{display:flex;flex:1;justify-content:space-around;gap:10px}
+.chapters__list a{display:flex;flex-direction:column;align-items:center;gap:4px}
+.chapters__list a:hover span{color:var(--green-700);text-decoration:underline}
+.chapters__list li{text-align:center;font-size:11.5px;font-weight:500;width:92px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.chapters__list img{width:44px;height:44px;border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+@media (max-width:980px){
+  .chapters__row{flex-wrap:wrap;justify-content:center;text-align:center}
+  .chapters__list{order:3;flex:1 1 100%;flex-wrap:wrap;justify-content:center;gap:14px 8px}
+  .chapters .btn{order:2}
+}
+@media (max-width:520px){.chapters__list li{width:30%}.chapters .btn{width:100%}}

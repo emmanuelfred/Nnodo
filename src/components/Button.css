@@ -1,0 +1,11 @@
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:600;font-size:14px;line-height:1.2;transition:transform .2s,filter .2s,background .2s;white-space:nowrap}
+.btn--gold{background:linear-gradient(180deg,#ffc247,#f0a31c);color:#2a1a00}
+.btn--gold:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn--outline{border:1.5px solid var(--gold);color:#fff}
+.btn--outline:hover{background:rgba(246,177,44,.15)}
+.btn--dark{background:var(--green-800);color:#fff}
+.btn--dark:hover{background:var(--green-700)}
+.btn--outline-dark{border:1.5px solid var(--green-800);color:var(--green-800)}
+.btn--outline-dark:hover{background:rgba(10,58,37,.08)}
+.btn--orange{background:linear-gradient(180deg,#f7a43a,#e0761a);color:#fff}
+.btn--orange:hover{filter:brightness(1.08)}

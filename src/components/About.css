@@ -1,0 +1,24 @@
+.about{background:var(--cream);color:var(--ink);padding:clamp(36px,5vw,56px) 0}
+.about__grid{display:grid;grid-template-columns:1fr 1.15fr 1.2fr;gap:clamp(18px,2.4vw,28px);align-items:stretch;padding-top:clamp(20px,6vw,60px)}
+.story{position:relative;border-radius:22px;overflow:hidden;min-height:260px;border:3px solid var(--gold-deep);background:#000 center/cover no-repeat}
+.story__play{position:absolute;inset:0;margin:auto;width:70px;height:70px;border-radius:50%;background:rgba(10,58,37,.92);color:#fff;display:grid;place-items:center;border:3px solid var(--gold);transition:transform .2s}
+.story__play:hover{transform:scale(1.08)}
+.story__note{position:absolute;inset:auto 0 0;background:rgba(6,42,27,.94);color:#fff;font-size:13px;padding:16px 18px;transform:translateY(100%);transition:transform .3s}
+.story__note.is-open{transform:none}
+.about__copy{align-self:center}
+.about__copy .eyebrow{color:var(--orange)}
+.about__copy h2{font-size:clamp(24px,2.4vw,30px);line-height:1.15;font-weight:800;color:var(--green-800);margin:8px 0 12px}
+.about__copy>p:not(.eyebrow){font-size:13.5px;color:#33463a;margin-bottom:18px}
+.impact{background:linear-gradient(160deg,var(--green-700),var(--green-900));color:#fff;border-radius:26px;padding:26px 24px 20px;border:2px solid rgba(246,177,44,.25);display:flex;flex-direction:column;justify-content:center}
+.impact h3{text-align:center;color:var(--gold);font-size:17px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{text-align:center;padding:0 6px;border-left:1px solid rgba(246,177,44,.4);display:flex;flex-direction:column;align-items:center;gap:4px}
+.stat:first-child{border:0}
+.stat svg{color:var(--gold)}
+.stat b{font-size:clamp(20px,2vw,24px);font-weight:700;line-height:1.1}
+.stat__text{font-size:clamp(16px,1.6vw,19px)!important}
+.stat small{text-wrap:balance;font-size:11.5px;color:#d6e4db;line-height:1.25}
+.impact blockquote{margin-top:22px;text-align:center;font-style:italic;color:var(--gold);font-size:14px;display:flex;align-items:center;gap:12px}
+.impact blockquote::before,.impact blockquote::after{content:"";height:1px;flex:1;background:rgba(246,177,44,.5)}
+@media (max-width:1000px){.about__grid{grid-template-columns:1fr}.story{min-height:clamp(220px,50vw,360px)}}
+@media (max-width:520px){.stats{grid-template-columns:repeat(2,1fr);gap:20px 0}.stat:nth-child(3){border:0}.impact blockquote{flex-direction:column;gap:6px}.impact blockquote::before,.impact blockquote::after{display:none}}
